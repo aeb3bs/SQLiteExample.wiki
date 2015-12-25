@@ -14,7 +14,7 @@ Feel free to ask for help at aeb3bs@virginia.edu.
 
 **Note that the main files besides the sqlite3 libraries are:**
 
-1) test.cpp-functions that demonstrate the core usage of SQL language (i.e. SELECT, INSERT, DELETE, UPDATE)
+1) test.cpp-functions that demonstrate the core usage of SQL language (i.e. SELECT, INSERT, DELETE, UPDATE). note that all the functions are commented out originally.
 
 2) test.db-the file that holds that database with all the data
 
